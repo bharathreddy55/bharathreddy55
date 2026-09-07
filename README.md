@@ -71,17 +71,25 @@
 | 🎓 **GateLabs** | AI-powered GATE CS exam platform — CBT simulator with timer, Gemini AI concept tutor, mistake analytics | [🎓 Demo](https://gatelabs-taupe.vercel.app) | [💻 Code](https://github.com/bharathreddy55/GateLabs) |
 | 🎙️ **AetherCast** | Podcast streaming service — browser audio recording booth, real-time waveform canvas, Gemini AI summaries | [🎙️ Demo](https://podcast-frontend-roan.vercel.app) | [💻 Code](https://github.com/bharathreddy55/AetherCast-MERN) |
 | ❄️ **AuraHabit** | RPG Habit & Goal Tracker — Anime Card Battler + Nordic Ice Fog design, weekly trends, built with Capacitor & Firebase | [🚀 Web App](https://aura-habit-roan.vercel.app) &nbsp;·&nbsp; [📱 Android APK](https://github.com/bharathreddy55/Aura_Habit/raw/main/releases/AuraHabit-v1.3.apk) | *Private Repo* |
+| 🧠 **QuizMe** | Online examination platform with feedback sentiment analysis and recommendation engine | — | [💻 Code](https://github.com/bharathreddy55/Quiz---Me) |
+| ☁️ **Smart Queue Alert** | Person detection and crowd alert system using AWS S3 and AWS Rekognition | — | [💻 Code](https://github.com/bharathreddy55/Smart-Queue-Alert-System) |
+| 🔒 **Digital Watermarking** | Image ownership verification and watermark embedding with OpenCV | — | [💻 Code](https://github.com/bharathreddy55/Digital-Watermarking-Images) |
 
 ---
 
 ### 🎓 Certifications & Experience
 
-| | Credential | Issued | Verify |
+| | Credential | Issuer / Issued | Verify |
 | :---: | :--- | :--- | :---: |
-| 🏆 | **Oracle OCI 2025 Generative AI Professional** &nbsp;·&nbsp; ID: `101961117OCI25GAIOCP` | Jul 2025 | [📄 View](https://github.com/bharathreddy55/bharathreddy55/blob/main/certificates/Oracle_Generative_AI_Professional.pdf) |
-| 🛡️ | **Google Cybersecurity Professional Certificate** &nbsp;·&nbsp; Coursera | Jul 2025 | [📄 View](https://github.com/bharathreddy55/bharathreddy55/blob/main/certificates/Google_Cybersecurity_Professional.pdf) · [🌐 Verify](https://coursera.org/verify/professional-cert/S9ELSG7CTYKC) |
-| 💼 | **Full Stack Web Development Internship** &nbsp;·&nbsp; Pantech Prolabs India Pvt Ltd | Dec 2024 | [📄 View](https://github.com/bharathreddy55/bharathreddy55/blob/main/certificates/Pantech_Full_Stack_Internship.pdf) |
-| 🔍 | **Cybersecurity Analyst Job Simulation** &nbsp;·&nbsp; Tata / Forage | Aug 2025 | [📄 View](https://github.com/bharathreddy55/bharathreddy55/blob/main/certificates/TATA_Forage_Cybersecurity_Analyst.pdf) |
+| 🏆 | **Oracle OCI 2025 Generative AI Professional** &nbsp;·&nbsp; `101961117OCI25GAIOCP` | Oracle &nbsp;·&nbsp; Jul 2025 | [📄 View](https://github.com/bharathreddy55/bharathreddy55/blob/main/certificates/Oracle_Generative_AI_Professional.pdf) |
+| 🤖 | **Claude Code in Action** &nbsp;·&nbsp; `zfsd6wb3oo9b` | Anthropic &nbsp;·&nbsp; May 2026 | [📄 View](https://github.com/bharathreddy55/bharathreddy55/blob/main/certificates/Claude%20Code%20in%20Action.pdf) · [🌐 Verify](https://verify.skilljar.com/c/zfsd6wb3oo9b) |
+| 🤖 | **Claude Code 101** | Anthropic &nbsp;·&nbsp; May 2026 | [📄 View](https://github.com/bharathreddy55/bharathreddy55/blob/main/certificates/Claude%20Code%20101.pdf) |
+| 🤖 | **Claude 101** &nbsp;·&nbsp; `wmfnq2pmzfaa` | Anthropic &nbsp;·&nbsp; May 2026 | [📄 View](https://github.com/bharathreddy55/bharathreddy55/blob/main/certificates/CLAUDE%20101.pdf) |
+| 🤖 | **Introduction to Claude Cowork** | Anthropic &nbsp;·&nbsp; May 2026 | [📄 View](https://github.com/bharathreddy55/bharathreddy55/blob/main/certificates/Introduction%20to%20CLaude%20cowork.pdf) |
+| 🧠 | **Generative AI Mastermind** | Outskill &nbsp;·&nbsp; Aug 2026 | [📄 View](https://github.com/bharathreddy55/bharathreddy55/blob/main/certificates/Allampati_Bharath_Kumar_Reddy_Certificate.pdf) |
+| 🛡️ | **Google Cybersecurity Professional Certificate** | Coursera &nbsp;·&nbsp; Jul 2025 | [📄 View](https://github.com/bharathreddy55/bharathreddy55/blob/main/certificates/Google_Cybersecurity_Professional.pdf) · [🌐 Verify](https://coursera.org/verify/professional-cert/S9ELSG7CTYKC) |
+| 💼 | **Full Stack Web Development Internship** | Pantech Prolabs &nbsp;·&nbsp; Dec 2024 | [📄 View](https://github.com/bharathreddy55/bharathreddy55/blob/main/certificates/Pantech_Full_Stack_Internship.pdf) |
+| 🔍 | **Cybersecurity Analyst Job Simulation** | Tata / Forage &nbsp;·&nbsp; Aug 2025 | [📄 View](https://github.com/bharathreddy55/bharathreddy55/blob/main/certificates/TATA_Forage_Cybersecurity_Analyst.pdf) |
 
 ---
 
