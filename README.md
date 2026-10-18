@@ -1,4 +1,4 @@
-## Hi, I'm Bharath 👋
+## Hi, I'm Bharath 👋 
 
 <p align="left">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=38B2AC&width=560&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+Microservices+%7C+Kafka;React+%7C+TypeScript+%7C+Node.js;Building+production-grade+software" alt="Typing SVG" />
