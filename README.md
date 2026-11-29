@@ -70,6 +70,7 @@
 | :--- | :--- | :---: | :---: |
 | ⚡ **ResearchAgent** | Autonomous 7-agent AI research team — Spring Boot 3, LangChain4j, RabbitMQ worker loop, Redis SSE stream, verified cited PDF reports | — | [💻 Code](https://github.com/bharathreddy55/Research-Agent) |
 | 🎟️ **SeatSync** | High-concurrency ticket booking — Spring Boot microservices, Kafka event streaming, Redis distributed locks, idempotent payments | [🚀 Demo](https://seat-sync-ecru.vercel.app) | [💻 Code](https://github.com/bharathreddy55/SeatSync) |
+| ☁️ **Limitless** | Cloud file manager turning Telegram into unlimited personal storage — date-grouped gallery, albums, IndexedDB, Capacitor mobile app | [🚀 Web App](https://limitless-tan.vercel.app) | [💻 Code](https://github.com/bharathreddy55/Limitless) |
 | 🎓 **GateLabs** | AI-powered GATE CS exam platform — CBT simulator with timer, Gemini AI concept tutor, mistake analytics | [🎓 Demo](https://gatelabs-taupe.vercel.app) | [💻 Code](https://github.com/bharathreddy55/GateLabs) |
 | 🎙️ **AetherCast** | Podcast streaming service — browser audio recording booth, real-time waveform canvas, Gemini AI summaries | [🎙️ Demo](https://podcast-frontend-roan.vercel.app) | [💻 Code](https://github.com/bharathreddy55/AetherCast-MERN) |
 | ❄️ **AuraHabit** | RPG Habit & Goal Tracker — Anime Card Battler + Nordic Ice Fog design, weekly trends, built with Capacitor & Firebase | [🚀 Web App](https://aura-habit-roan.vercel.app) &nbsp;·&nbsp; [📱 Android APK](https://github.com/bharathreddy55/Aura_Habit/raw/main/releases/AuraHabit-v1.3.apk) | *Private Repo* |
@@ -98,7 +99,7 @@
 ### 🔥 GitHub Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=bharathreddy55&theme=nord&cb=2" alt="Bharath's GitHub Streak" height="155" />
+  <img src="https://streak-stats.demolab.com?user=bharathreddy55&theme=nord&cb=3" alt="Bharath's GitHub Streak" height="155" />
 </p>
 
 
