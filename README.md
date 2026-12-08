@@ -1,7 +1,7 @@
-## Hi, I'm Bharath 👋 
+## Hi, I'm Bharath 👋
 
 <p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=38B2AC&width=560&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+Microservices+%7C+Kafka;React+%7C+TypeScript+%7C+Node.js;Building+production-grade+software" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=38B2AC&width=560&lines=Full+Stack+AI+%26+Java+Engineer;Spring+Boot+%7C+Microservices+%7C+Kafka;LangChain4j+%7C+Gemini+AI+%7C+RabbitMQ;React+%7C+TypeScript+%7C+Capacitor" alt="Typing SVG" />
 </p>
 
 <p align="left">
@@ -14,7 +14,7 @@
   <a href="mailto:bharath02032508@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-**B.Tech CSE graduate from VIT (Class of 2026)** — I build full-stack systems with a focus on backend architecture, distributed systems, and AI-integrated products. I enjoy solving real engineering problems — from Redis-based concurrency locks to Gemini AI integrations — and shipping things that work in production.
+**B.Tech CSE (Information Security) graduate from VIT Vellore (Class of 2026)** — I build production-grade full-stack Java & AI systems with a focus on distributed backend architecture, autonomous multi-agent pipelines, and application security. From Spring Boot microservices with Kafka, RabbitMQ, and Redis locks to LangChain4j research loops and TypeScript/React + Capacitor apps, I ship resilient software built beyond the happy path.
 
 ---
 
@@ -33,13 +33,16 @@
   <img src="https://img.shields.io/badge/Spring_Cloud-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring Cloud" />
   <img src="https://img.shields.io/badge/Spring_Framework-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring Framework" />
   <img src="https://img.shields.io/badge/Microservices-3D3D3D?style=for-the-badge" alt="Microservices" />
+  <img src="https://img.shields.io/badge/LangChain4j-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain4j" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/React.js-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React.js" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Capacitor-119EFF?style=for-the-badge&logo=capacitor&logoColor=white" alt="Capacitor" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
@@ -58,6 +61,7 @@
   <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white" alt="Apache Kafka" />
   <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white" alt="RabbitMQ" />
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/Gemini_AI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini AI" />
   <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
 </p>
@@ -68,15 +72,15 @@
 
 | Project | What it does | Live / Demo | Code |
 | :--- | :--- | :---: | :---: |
-| ⚡ **ResearchAgent** | Autonomous 7-agent AI research team — Spring Boot 3, LangChain4j, RabbitMQ worker loop, Redis SSE stream, verified cited PDF reports | — | [💻 Code](https://github.com/bharathreddy55/Research-Agent) |
+| ⚡ **ResearchAgent** | Autonomous 7-agent AI research team — Spring Boot 3, LangChain4j, RabbitMQ worker loop, Redis SSE stream, SSRF guards & cited PDF reports | — | [💻 Code](https://github.com/bharathreddy55/Research-Agent) |
 | 🎟️ **SeatSync** | High-concurrency ticket booking — Spring Boot microservices, Kafka event streaming, Redis distributed locks, idempotent payments | [🚀 Demo](https://seat-sync-ecru.vercel.app) | [💻 Code](https://github.com/bharathreddy55/SeatSync) |
-| ☁️ **Limitless** | Cloud file manager turning Telegram into unlimited personal storage — date-grouped gallery, albums, IndexedDB, Capacitor mobile app | [🚀 Web App](https://limitless-tan.vercel.app) | [💻 Code](https://github.com/bharathreddy55/Limitless) |
-| 🎓 **GateLabs** | AI-powered GATE CS exam platform — CBT simulator with timer, Gemini AI concept tutor, mistake analytics | [🎓 Demo](https://gatelabs-taupe.vercel.app) | [💻 Code](https://github.com/bharathreddy55/GateLabs) |
-| 🎙️ **AetherCast** | Podcast streaming service — browser audio recording booth, real-time waveform canvas, Gemini AI summaries | [🎙️ Demo](https://podcast-frontend-roan.vercel.app) | [💻 Code](https://github.com/bharathreddy55/AetherCast-MERN) |
-| ❄️ **AuraHabit** | RPG Habit & Goal Tracker — Anime Card Battler + Nordic Ice Fog design, weekly trends, built with Capacitor & Firebase | [🚀 Web App](https://aura-habit-roan.vercel.app) &nbsp;·&nbsp; [📱 Android APK](https://github.com/bharathreddy55/Aura_Habit/raw/main/releases/AuraHabit-v1.3.apk) | *Private Repo* |
+| ☁️ **Limitless** | Cross-platform Telegram cloud file manager — date-grouped gallery, nested albums, IndexedDB, Capacitor 8 Android/iOS with Keystore security | [🚀 Web App](https://limitless-tan.vercel.app) | [💻 Code](https://github.com/bharathreddy55/Limitless) |
+| 🎓 **GateLabs** | Multi-exam prep workspace (GATE CS/IT, APPSC Group 2, RRB Station Master, SBI Clerk) — CBT simulator, Gemini AI tutor, mistake analytics | [🎓 Demo](https://gatelabs-taupe.vercel.app) | [💻 Code](https://github.com/bharathreddy55/GateLabs) |
+| 🎙️ **AetherCast** | MERN audio & podcast streaming platform — persistent global player, PWA offline support, Canvas waveform booth, Gemini AI summaries, Supabase ES256 auth | [🎙️ Demo](https://aether-cast-mern.vercel.app/) | [💻 Code](https://github.com/bharathreddy55/AetherCast-MERN) |
+| ❄️ **AuraHabit** | RPG Habit & Goal Tracker — Anime Card Battler + Nordic Ice Fog design, weekly trends, built with Capacitor & Firebase | [🚀 Web App](https://aura-habit-roan.vercel.app) | *Private Repo · Android APK* |
 | 🧠 **QuizMe** | Online examination platform with feedback sentiment analysis and recommendation engine | — | [💻 Code](https://github.com/bharathreddy55/Quiz---Me) |
 | ☁️ **Smart Queue Alert** | Person detection and crowd alert system using AWS S3 and AWS Rekognition | — | [💻 Code](https://github.com/bharathreddy55/Smart-Queue-Alert-System) |
-| 🔒 **Digital Watermarking** | Image ownership verification and watermark embedding with OpenCV | — | [💻 Code](https://github.com/bharathreddy55/Digital-Watermarking-Images) |
+| 🔒 **Digital Watermarking** | Image ownership verification and watermark embedding with LSB/DCT & OpenCV | — | [💻 Code](https://github.com/bharathreddy55/Digital-Watermarking-Images) |
 
 ---
 
@@ -86,25 +90,25 @@
 | :---: | :--- | :--- | :---: |
 | 🏆 | **Oracle OCI 2025 Generative AI Professional** &nbsp;·&nbsp; `101961117OCI25GAIOCP` | Oracle &nbsp;·&nbsp; Jul 2025 | [📄 View](https://github.com/bharathreddy55/bharathreddy55/blob/main/certificates/Oracle_Generative_AI_Professional.pdf) |
 | 🤖 | **Claude Code in Action** &nbsp;·&nbsp; `zfsd6wb3oo9b` | Anthropic &nbsp;·&nbsp; May 2026 | [📄 View](https://github.com/bharathreddy55/bharathreddy55/blob/main/certificates/Claude%20Code%20in%20Action.pdf) · [🌐 Verify](https://verify.skilljar.com/c/zfsd6wb3oo9b) |
-| 🤖 | **Claude Code 101** | Anthropic &nbsp;·&nbsp; May 2026 | [📄 View](https://github.com/bharathreddy55/bharathreddy55/blob/main/certificates/Claude%20Code%20101.pdf) |
-| 🤖 | **Claude 101** &nbsp;·&nbsp; `wmfnq2pmzfaa` | Anthropic &nbsp;·&nbsp; May 2026 | [📄 View](https://github.com/bharathreddy55/bharathreddy55/blob/main/certificates/CLAUDE%20101.pdf) |
+| 🤖 | **Claude Code 101** &nbsp;·&nbsp; `3s4d9e9zojvn` | Anthropic &nbsp;·&nbsp; May 2026 | [📄 View](https://github.com/bharathreddy55/bharathreddy55/blob/main/certificates/Claude%20Code%20101.pdf) · [🌐 Verify](https://verify.skilljar.com/c/3s4d9e9zojvn) |
+| 🤖 | **Claude 101** &nbsp;·&nbsp; `wmfnq2pmzfaa` | Anthropic &nbsp;·&nbsp; May 2026 | [📄 View](https://github.com/bharathreddy55/bharathreddy55/blob/main/certificates/CLAUDE%20101.pdf) · [🌐 Verify](https://verify.skilljar.com/c/wmfnq2pmzfaa) |
 | 🤖 | **Introduction to Claude Cowork** | Anthropic &nbsp;·&nbsp; May 2026 | [📄 View](https://github.com/bharathreddy55/bharathreddy55/blob/main/certificates/Introduction%20to%20CLaude%20cowork.pdf) |
 | 🧠 | **Generative AI Mastermind** | Outskill &nbsp;·&nbsp; Aug 2026 | [📄 View](https://github.com/bharathreddy55/bharathreddy55/blob/main/certificates/Allampati_Bharath_Kumar_Reddy_Certificate.pdf) |
 | 🛡️ | **Google Cybersecurity Professional Certificate** | Coursera &nbsp;·&nbsp; Jul 2025 | [📄 View](https://github.com/bharathreddy55/bharathreddy55/blob/main/certificates/Google_Cybersecurity_Professional.pdf) · [🌐 Verify](https://coursera.org/verify/professional-cert/S9ELSG7CTYKC) |
-| 💼 | **Full Stack Web Development Internship** | Pantech Prolabs &nbsp;·&nbsp; Dec 2024 | [📄 View](https://github.com/bharathreddy55/bharathreddy55/blob/main/certificates/Pantech_Full_Stack_Internship.pdf) |
-| 🔍 | **Cybersecurity Analyst Job Simulation** | Tata / Forage &nbsp;·&nbsp; Aug 2025 | [📄 View](https://github.com/bharathreddy55/bharathreddy55/blob/main/certificates/TATA_Forage_Cybersecurity_Analyst.pdf) |
+| 💼 | **Full Stack Web Development Internship** &nbsp;·&nbsp; `CERT_MY7HRD18` | Pantech Prolabs &nbsp;·&nbsp; Dec 2024 | [📄 View](https://github.com/bharathreddy55/bharathreddy55/blob/main/certificates/Pantech_Full_Stack_Internship.pdf) |
+| 🔍 | **Cybersecurity Analyst Job Simulation** &nbsp;·&nbsp; `Wc6nPyzggSufBhQhZ` | Tata / Forage &nbsp;·&nbsp; Aug 2025 | [📄 View](https://github.com/bharathreddy55/bharathreddy55/blob/main/certificates/TATA_Forage_Cybersecurity_Analyst.pdf) |
 
 ---
 
 ### 🔥 GitHub Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=bharathreddy55&theme=nord&cb=3" alt="Bharath's GitHub Streak" height="155" />
+  <img src="https://streak-stats.demolab.com?user=bharathreddy55&theme=nord&cb=4" alt="Bharath's GitHub Streak" height="155" />
 </p>
 
 
 
 * ☕ **Core Java:** ![OOP](https://img.shields.io/badge/OOP-3D3D3D?style=for-the-badge) ![Collections](https://img.shields.io/badge/Collections_Framework-3D3D3D?style=for-the-badge) ![Exception Handling](https://img.shields.io/badge/Exception_Handling-3D3D3D?style=for-the-badge) ![Stream API](https://img.shields.io/badge/Stream_API-3D3D3D?style=for-the-badge) ![Multithreading](https://img.shields.io/badge/Multithreading-3D3D3D?style=for-the-badge)
-* 📚 **Coursework:** ![DSA](https://img.shields.io/badge/Data_Structures_%26_Algorithms-3D3D3D?style=for-the-badge) ![DBMS](https://img.shields.io/badge/DBMS-3D3D3D?style=for-the-badge) ![OS](https://img.shields.io/badge/Operating_Systems-3D3D3D?style=for-the-badge)
-* 🌱 **Currently exploring:** RESTful API design patterns, distributed systems concepts
+* 📚 **Coursework:** ![DSA](https://img.shields.io/badge/Data_Structures_%26_Algorithms-3D3D3D?style=for-the-badge) ![DBMS](https://img.shields.io/badge/DBMS-3D3D3D?style=for-the-badge) ![OS](https://img.shields.io/badge/Operating_Systems-3D3D3D?style=for-the-badge) ![System Design](https://img.shields.io/badge/System_Design-3D3D3D?style=for-the-badge) ![Information Security](https://img.shields.io/badge/Information_Security-3D3D3D?style=for-the-badge)
+* 🌱 **Currently exploring:** Multi-Agent AI Orchestration, Cloud-Native Security & Distributed Consensus
 
