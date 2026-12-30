@@ -5,13 +5,13 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;duration=2600&amp;pause=1600&amp;color=238A83&amp;width=460&amp;height=34&amp;lines=Preventing+double+bookings;Checking+citations+in+AI+reports;Finding+patterns+in+exam+mistakes" alt="Project highlights: seat reservations, research citations and exam analytics" />
 
 <p align="left">
-  <a href="https://bharath-reddy-mu.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/%F0%9F%8C%90_Portfolio-0052CC?style=for-the-badge&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://bharath-reddy-mu.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-176B69?style=for-the-badge" height="28" alt="Portfolio" /></a>
   &nbsp;
-  <a href="https://github.com/bharathreddy55/bharathreddy55/blob/main/Bharath_Allampati_Resume.pdf" target="_blank"><img src="https://img.shields.io/badge/%F0%9F%93%84_Resume-238636?style=for-the-badge&logoColor=white" alt="Resume" /></a>
+  <a href="https://bharath-reddy-mu.vercel.app/Bharath_Allampati_Resume.pdf"><img src="https://img.shields.io/badge/Resume-176B69?style=for-the-badge" height="28" alt="Resume" /></a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/bharath-allampati-cse/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/bharath-allampati-cse/"><img src="https://img.shields.io/badge/LinkedIn-176B69?style=for-the-badge" height="28" alt="LinkedIn" /></a>
   &nbsp;
-  <a href="mailto:bharath02032508@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:allampatibharathkumarreddy@gmail.com"><img src="https://img.shields.io/badge/Email-176B69?style=for-the-badge" height="28" alt="Email" /></a>
 </p>
 
 I graduated from VIT Vellore in 2026 with a B.Tech in Computer Science and Engineering (Information Security).  
