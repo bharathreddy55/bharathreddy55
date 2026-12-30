@@ -81,10 +81,18 @@ GateLabs helps exam candidates see which topics cost them marks. It applies each
 
 ---
 
-### Experience
+### Virtual Training
 
-**Full Stack Web Development Internship**  
-Pantech Prolabs India Pvt Ltd · [Internship certificate](certificates/Pantech_Full_Stack_Internship.pdf) issued 22 December 2024
+**Full Stack Web Development** · Pantech Prolabs India Pvt Ltd  
+[Certificate](certificates/Pantech_Full_Stack_Internship.pdf) issued 22 December 2024
+
+Guided coursework included three hands-on projects.
+
+- Built a responsive personal website with HTML, CSS and JavaScript, including a light and dark mode toggle.
+- Created a weather app that fetched data from a public API.
+- Used React’s Context API to manage state in a to-do app.
+
+Other exercises covered building REST APIs, connecting PostgreSQL and MongoDB, testing with Jest and Mocha, and deploying applications with Docker and Heroku.
 
 ### Virtual Job Simulations
 
