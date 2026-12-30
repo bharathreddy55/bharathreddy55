@@ -81,7 +81,20 @@ GateLabs helps exam candidates see which topics cost them marks. It applies each
 
 ---
 
-### 🎓 Certifications & Experience
+### Experience
+
+**Full Stack Web Development Internship**  
+Pantech Prolabs India Pvt Ltd · [Internship certificate](certificates/Pantech_Full_Stack_Internship.pdf) issued 22 December 2024
+
+### Virtual Job Simulations
+
+**Cybersecurity Analyst Job Simulation** · Tata via Forage · August 2025
+
+Assessed an identity and access management (IAM) strategy, designed a custom IAM solution and practiced platform integration. [View certificate](certificates/TATA_Forage_Cybersecurity_Analyst.pdf)
+
+---
+
+### Certifications
 
 | | Credential | Issuer / Issued | Verify |
 | :---: | :--- | :--- | :---: |
@@ -92,8 +105,6 @@ GateLabs helps exam candidates see which topics cost them marks. It applies each
 | 🤖 | **Introduction to Claude Cowork** | Anthropic &nbsp;·&nbsp; May 2026 | [📄 View](https://github.com/bharathreddy55/bharathreddy55/blob/main/certificates/Introduction%20to%20CLaude%20cowork.pdf) |
 | 🧠 | **Generative AI Mastermind** | Outskill &nbsp;·&nbsp; Aug 2026 | [📄 View](https://github.com/bharathreddy55/bharathreddy55/blob/main/certificates/Allampati_Bharath_Kumar_Reddy_Certificate.pdf) |
 | 🛡️ | **Google Cybersecurity Professional Certificate** | Coursera &nbsp;·&nbsp; Jul 2025 | [📄 View](https://github.com/bharathreddy55/bharathreddy55/blob/main/certificates/Google_Cybersecurity_Professional.pdf) · [🌐 Verify](https://coursera.org/verify/professional-cert/S9ELSG7CTYKC) |
-| 💼 | **Full Stack Web Development Internship** &nbsp;·&nbsp; `CERT_MY7HRD18` | Pantech Prolabs &nbsp;·&nbsp; Dec 2024 | [📄 View](https://github.com/bharathreddy55/bharathreddy55/blob/main/certificates/Pantech_Full_Stack_Internship.pdf) |
-| 🔍 | **Cybersecurity Analyst Job Simulation** &nbsp;·&nbsp; `Wc6nPyzggSufBhQhZ` | Tata / Forage &nbsp;·&nbsp; Aug 2025 | [📄 View](https://github.com/bharathreddy55/bharathreddy55/blob/main/certificates/TATA_Forage_Cybersecurity_Analyst.pdf) |
 
 ---
 
