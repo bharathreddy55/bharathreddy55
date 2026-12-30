@@ -1,55 +1,71 @@
 ## Hi, I'm Bharath
 
-**Software Engineer | Java • Full Stack • Applied AI**
+**Software Engineer**  
+Java · Full Stack · Applied AI
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;duration=2600&amp;pause=1600&amp;color=238A83&amp;width=460&amp;height=34&amp;lines=Preventing+double+bookings;Checking+citations+in+AI+reports;Finding+patterns+in+exam+mistakes" alt="Project highlights: seat reservations, research citations and exam analytics" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;duration=2600&amp;pause=1600&amp;color=21847F&amp;width=385&amp;height=34&amp;lines=Preventing+double+bookings;Checking+citations+in+AI+reports;Finding+patterns+in+exam+mistakes" alt="Project highlights: seat reservations, research citations and exam analytics" />
 
 <p align="left">
-  <a href="https://bharath-reddy-mu.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-176B69?style=for-the-badge" height="28" alt="Portfolio" /></a>
-  &nbsp;
-  <a href="https://bharath-reddy-mu.vercel.app/Bharath_Allampati_Resume.pdf"><img src="https://img.shields.io/badge/Resume-176B69?style=for-the-badge" height="28" alt="Resume" /></a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/bharath-allampati-cse/"><img src="https://img.shields.io/badge/LinkedIn-176B69?style=for-the-badge" height="28" alt="LinkedIn" /></a>
-  &nbsp;
-  <a href="mailto:allampatibharathkumarreddy@gmail.com"><img src="https://img.shields.io/badge/Email-176B69?style=for-the-badge" height="28" alt="Email" /></a>
+  <a href="https://bharath-reddy-mu.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-176B69?style=flat-square" height="20" alt="Portfolio" /></a>
+  <a href="https://bharath-reddy-mu.vercel.app/Bharath_Allampati_Resume.pdf"><img src="https://img.shields.io/badge/Resume-176B69?style=flat-square" height="20" alt="Resume" /></a>
+  <a href="https://www.linkedin.com/in/bharath-allampati-cse/"><img src="https://img.shields.io/badge/LinkedIn-176B69?style=flat-square" height="20" alt="LinkedIn" /></a>
+  <a href="mailto:allampatibharathkumarreddy@gmail.com"><img src="https://img.shields.io/badge/Email-176B69?style=flat-square" height="20" alt="Email" /></a>
 </p>
 
-I graduated from VIT Vellore in 2026 with a B.Tech in Computer Science and Engineering (Information Security).  
-I built [SeatSync](https://github.com/bharathreddy55/SeatSync) to prevent double bookings and [ResearchAgent](https://github.com/bharathreddy55/Research-Agent) to generate reports with traceable citations.  
-I'm currently learning how to deploy and monitor AI workflows in the cloud.  
-**Open to Software Engineer and Forward Deployment Engineer roles.**
+I’m a 2026 VIT Vellore graduate in Computer Science and Engineering (Information Security). I’m learning to deploy and monitor AI workflows in the cloud.
 
----
+**Open to Software Engineer and Forward Deployment Engineer roles.**
 
 ### Featured Projects
 
 #### [ResearchAgent](https://github.com/bharathreddy55/Research-Agent) · Ongoing
 
-ResearchAgent turns a question into a PDF report that readers can check against saved sources. A Spring Boot API queues research jobs in RabbitMQ. Seven agents plan searches, review evidence and check citations.
+Seven agents turn a question into a cited PDF. Spring Boot queues jobs in RabbitMQ. Select **Preview** in the portfolio to check claims against saved sources.
+
+[**Preview cases**](https://bharath-reddy-mu.vercel.app/#researchagent) · [Source code](https://github.com/bharathreddy55/Research-Agent) · [Agent workflow](examples/workflows.md#researchagent)
+
+<details>
+<summary>Evidence review and sample report</summary>
 
 **Evidence check** · Six of seven quotations matched the source text. Only two claim selections matched the reviewer’s choices. These synthetic cases include deliberate errors to test the review process. They don’t measure live model accuracy.
 
-[**Source code**](https://github.com/bharathreddy55/Research-Agent) · [Try the evidence review](https://bharath-reddy-mu.vercel.app/#researchagent) (select **Preview**) · [Synthetic sample PDF](examples/evidence-example.pdf) · [Agent workflow](examples/workflows.md#researchagent) · [Evaluation](https://github.com/bharathreddy55/Research-Agent/tree/main/evaluation/v1)
+[Synthetic sample PDF](examples/evidence-example.pdf) · [Evaluation](https://github.com/bharathreddy55/Research-Agent/tree/main/evaluation/v1)
+
+</details>
 
 #### [SeatSync](https://github.com/bharathreddy55/SeatSync)
 
-SeatSync lets groups reserve adjacent seats together. PostgreSQL row locks protect competing holds, and the booking service checks the hold before confirming a reservation.
+Groups can reserve adjacent seats together. PostgreSQL row locks prevent competing bookings from claiming the same seat. The demo simulates checkout.
+
+[**Guest demo**](https://seat-sync-ecru.vercel.app/demo) · [Source code](https://github.com/bharathreddy55/SeatSync) · [Watch checkout](https://bharath-reddy-mu.vercel.app/Tours/checkout.mp4)
+
+<details>
+<summary>Seat map and concurrency test</summary>
+
+<a href="https://seat-sync-ecru.vercel.app/demo"><img src="https://raw.githubusercontent.com/bharathreddy55/SeatSync/main/docs/demo/seat-selection.png" width="560" alt="Two adjacent seats selected in SeatSync’s guest booking screen" /></a>
 
 **Concurrency test** · Two groups requested overlapping seats. One group secured its seats, and the other group's remaining seat stayed available. [Integration test run](https://github.com/bharathreddy55/SeatSync/actions/runs/51037414150)
 
-[![Two adjacent seats selected in SeatSync’s guest booking screen](https://raw.githubusercontent.com/bharathreddy55/SeatSync/main/docs/demo/seat-selection.png)](https://seat-sync-ecru.vercel.app/demo)
+[Booking workflow](examples/workflows.md#seatsync)
 
-[**Guest demo**](https://seat-sync-ecru.vercel.app/demo) (simulated checkout) · [Source code](https://github.com/bharathreddy55/SeatSync) · [Watch checkout](https://bharath-reddy-mu.vercel.app/Tours/checkout.mp4) · [Booking workflow](examples/workflows.md#seatsync)
+</details>
 
 #### [GateLabs](https://github.com/bharathreddy55/GateLabs)
 
-GateLabs helps exam candidates see which topics cost them marks. It applies each exam’s scoring rules, saves attempts and links missed questions to worked answers.
+Students can see where they lost marks and review worked answers. The guest demo includes sample attempts scored with exam-specific rules.
+
+[**Guest demo**](https://gatelabs-taupe.vercel.app/#/demo) · [Source code](https://github.com/bharathreddy55/GateLabs) · [Watch a result review](https://bharath-reddy-mu.vercel.app/Tours/results.webm)
+
+<details>
+<summary>Exam dashboard and scoring tests</summary>
+
+<a href="https://gatelabs-taupe.vercel.app/#/demo"><img src="https://raw.githubusercontent.com/bharathreddy55/GateLabs/main/public/demo/workspace.png" width="560" alt="GateLabs guest dashboard with sample exam attempts and progress" /></a>
 
 **Scoring checks** · [14 automated tests passed](https://github.com/bharathreddy55/Portfolio_Bharath#reproducing-the-project-results) across scoring, attempt history and analytics, including skipped answers and negative marking.
 
-[![GateLabs guest dashboard with sample exam attempts and progress](https://raw.githubusercontent.com/bharathreddy55/GateLabs/main/public/demo/workspace.png)](https://gatelabs-taupe.vercel.app/#/demo)
+[Scoring workflow](examples/workflows.md#gatelabs)
 
-[**Guest demo**](https://gatelabs-taupe.vercel.app/#/demo) (sample results) · [Source code](https://github.com/bharathreddy55/GateLabs) · [Watch a result review](https://bharath-reddy-mu.vercel.app/Tours/results.webm) · [Scoring workflow](examples/workflows.md#gatelabs)
+</details>
 
 <details>
 <summary><strong>Six more projects</strong></summary>
@@ -63,30 +79,40 @@ GateLabs helps exam candidates see which topics cost them marks. It applies each
 
 </details>
 
----
-
 ### Technical Skills
 
-| Area | Skills |
-| :--- | :--- |
-| **Java & APIs** | ![Java](https://img.shields.io/badge/Java-176B69?style=flat) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-176B69?style=flat) ![REST APIs](https://img.shields.io/badge/REST_APIs-34465A?style=flat) |
-| **Web** | ![TypeScript](https://img.shields.io/badge/TypeScript-34465A?style=flat) ![React](https://img.shields.io/badge/React-34465A?style=flat) ![JavaScript](https://img.shields.io/badge/JavaScript-34465A?style=flat) |
-| **Databases** | ![SQL](https://img.shields.io/badge/SQL-34465A?style=flat) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-34465A?style=flat) ![Redis](https://img.shields.io/badge/Redis-34465A?style=flat) |
-| **Messaging & deployment** | ![Kafka](https://img.shields.io/badge/Kafka-34465A?style=flat) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-34465A?style=flat) ![Docker](https://img.shields.io/badge/Docker-34465A?style=flat) |
-| **AI** | ![LangChain4j](https://img.shields.io/badge/LangChain4j-34465A?style=flat) ![Gemini API](https://img.shields.io/badge/Gemini_API-34465A?style=flat) |
-| **Additional tools** | Python (Basic), Node.js (Basic), Express.js (Basic) |
-| **Core Java** | Object-oriented programming, collections, streams, exception handling, multithreading |
-| **CS fundamentals** | Data structures and algorithms, database management, operating systems, system design, information security |
+**Java & APIs**  
+![Java](https://img.shields.io/badge/Java-176B69?style=flat) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-176B69?style=flat) ![REST APIs](https://img.shields.io/badge/REST_APIs-34465A?style=flat)
 
+**Web**  
+![TypeScript](https://img.shields.io/badge/TypeScript-34465A?style=flat) ![React](https://img.shields.io/badge/React-34465A?style=flat) ![JavaScript](https://img.shields.io/badge/JavaScript-34465A?style=flat)
 
----
+**Databases**  
+![SQL](https://img.shields.io/badge/SQL-34465A?style=flat) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-34465A?style=flat) ![Redis](https://img.shields.io/badge/Redis-34465A?style=flat)
+
+**Infrastructure**  
+![Kafka](https://img.shields.io/badge/Kafka-34465A?style=flat) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-34465A?style=flat) ![Docker](https://img.shields.io/badge/Docker-34465A?style=flat)
+
+**AI**  
+![LangChain4j](https://img.shields.io/badge/LangChain4j-34465A?style=flat) ![Gemini API](https://img.shields.io/badge/Gemini_API-34465A?style=flat)
+
+**Additional tools** · Python (Basic), Node.js (Basic), Express.js (Basic)
+
+<details>
+<summary>Core Java and computer science fundamentals</summary>
+
+- **Core Java** · Object-oriented programming, collections, streams, exception handling, multithreading
+- **CS fundamentals** · Data structures and algorithms, database management, operating systems, system design, information security
+
+</details>
 
 ### Virtual Training
 
 **Full Stack Web Development** · Pantech Prolabs India Pvt Ltd  
 [Certificate](certificates/Pantech_Full_Stack_Internship.pdf) issued 22 December 2024
 
-Guided coursework included three hands-on projects.
+<details>
+<summary>Three guided projects and development tools</summary>
 
 - Built a responsive personal website with HTML, CSS and JavaScript, including a light and dark mode toggle.
 - Created a weather app that fetched data from a public API.
@@ -94,29 +120,29 @@ Guided coursework included three hands-on projects.
 
 Other exercises covered building REST APIs, connecting PostgreSQL and MongoDB, testing with Jest and Mocha, and deploying applications with Docker and Heroku.
 
+</details>
+
 ### Virtual Job Simulations
 
 **Cybersecurity Analyst Job Simulation** · Tata via Forage · August 2025
 
 Assessed an identity and access management (IAM) strategy, designed a custom IAM solution and practiced platform integration. [View certificate](certificates/TATA_Forage_Cybersecurity_Analyst.pdf)
 
----
-
 ### Certifications
 
 #### Professional credentials
 
-| Credential | Issuer | Issued | Links |
-| :--- | :--- | :--- | :--- |
-| **Oracle Cloud Infrastructure 2025 Certified Generative AI Professional** | Oracle | Jul 2025 | [PDF](certificates/Oracle_Generative_AI_Professional.pdf) |
-| **Google Cybersecurity Professional Certificate** | Google via Coursera | Jul 2025 | [PDF](certificates/Google_Cybersecurity_Professional.pdf) · [Verify](https://coursera.org/verify/professional-cert/S9ELSG7CTYKC) |
+- **Oracle Cloud Infrastructure 2025 Certified Generative AI Professional**  
+  Oracle · Jul 2025 · [PDF](certificates/Oracle_Generative_AI_Professional.pdf)
+- **Google Cybersecurity Professional Certificate**  
+  Google via Coursera · Jul 2025 · [PDF](certificates/Google_Cybersecurity_Professional.pdf) · [Verify](https://coursera.org/verify/professional-cert/S9ELSG7CTYKC)
 
 #### Course completions
 
 **Claude Code in Action** · Anthropic · May 2026 · [PDF](certificates/Claude%20Code%20in%20Action.pdf) · [Verify](https://verify.skilljar.com/c/zfsd6wb3oo9b)
 
 <details>
-<summary>Four more courses</summary>
+<summary><strong>Four more courses</strong></summary>
 
 - **Claude Code 101** · Anthropic · May 2026 · [PDF](certificates/Claude%20Code%20101.pdf) · [Verify](https://verify.skilljar.com/c/3s4d9e9zojvn)
 - **Claude 101** · Anthropic · May 2026 · [PDF](certificates/CLAUDE%20101.pdf) · [Verify](https://verify.skilljar.com/c/wmfnq2pmzfaa)
@@ -124,8 +150,6 @@ Assessed an identity and access management (IAM) strategy, designed a custom IAM
 - **Generative AI Mastermind** · Outskill · [PDF](certificates/Allampati_Bharath_Kumar_Reddy_Certificate.pdf)
 
 </details>
-
----
 
 ### Currently exploring
 
