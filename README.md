@@ -127,11 +127,15 @@ Assessed an identity and access management (IAM) strategy, designed a custom IAM
 
 ---
 
-### 🔥 GitHub Streak
+### Currently exploring
+
+Multi-agent orchestration, cloud security and distributed consensus.
+
+### GitHub Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=bharathreddy55&theme=nord&cb=4" alt="Bharath's GitHub Streak" height="155" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=bharathreddy55&amp;theme=nord" />
+    <img src="https://streak-stats.demolab.com?user=bharathreddy55" width="495" alt="Bharath's GitHub Streak — total contributions, current streak and longest streak" />
+  </picture>
 </p>
-
-* 🌱 **Currently exploring:** Multi-Agent AI Orchestration, Cloud-Native Security & Distributed Consensus
-
