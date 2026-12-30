@@ -18,6 +18,8 @@ I’m a 2026 VIT Vellore graduate in Computer Science and Engineering (Informati
 
 ### Featured Projects
 
+**Engineering case studies** · [Recover a stalled report](examples/researchagent.md) · [Prevent double bookings](examples/seatsync.md) · [Verify exam results](examples/gatelabs.md)
+
 #### [ResearchAgent](https://github.com/bharathreddy55/Research-Agent) · Ongoing
 
 Seven agents turn a question into a cited PDF. Spring Boot queues jobs in RabbitMQ. Select **Preview** in the portfolio to check claims against saved sources.
@@ -44,7 +46,7 @@ Groups can reserve adjacent seats together. PostgreSQL row locks prevent competi
 
 <a href="https://seat-sync-ecru.vercel.app/demo"><img src="https://raw.githubusercontent.com/bharathreddy55/SeatSync/main/docs/demo/seat-selection.png" width="560" alt="Two adjacent seats selected in SeatSync’s guest booking screen" /></a>
 
-**Concurrency test** · Two groups requested overlapping seats. One group secured its seats, and the other group's remaining seat stayed available. [Integration test run](https://github.com/bharathreddy55/SeatSync/actions/runs/51037414150)
+**Concurrency test** · Two groups requested overlapping seats. One group secured its seats, and the other group's remaining seat stayed available. [Integration test run](https://github.com/bharathreddy55/SeatSync/actions/runs/52699161404)
 
 [Booking workflow](examples/workflows.md#seatsync)
 
@@ -61,7 +63,7 @@ Students can see where they lost marks and review worked answers. The guest demo
 
 <a href="https://gatelabs-taupe.vercel.app/#/demo"><img src="https://raw.githubusercontent.com/bharathreddy55/GateLabs/main/public/demo/workspace.png" width="560" alt="GateLabs guest dashboard with sample exam attempts and progress" /></a>
 
-**Scoring checks** · [14 automated tests passed](https://github.com/bharathreddy55/Portfolio_Bharath#reproducing-the-project-results) across scoring, attempt history and analytics, including skipped answers and negative marking.
+**Checks** · [102 unit tests passed](https://github.com/bharathreddy55/GateLabs/actions/runs/52700087748), along with browser and Firestore checks. [Reproduce the scoring benchmark](examples/gatelabs.md#measuring-scoring-cost).
 
 [Scoring workflow](examples/workflows.md#gatelabs)
 
