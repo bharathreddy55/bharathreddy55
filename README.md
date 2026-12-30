@@ -21,19 +21,47 @@ I'm currently learning how to deploy and monitor AI workflows in the cloud.
 
 ---
 
-### ⚡ Projects — Live Demos & Source Code
+### Featured Projects
 
-| Project | What it does | Live / Demo | Code |
-| :--- | :--- | :---: | :---: |
-| ⚡ **ResearchAgent** | Autonomous 7-agent AI research team — Spring Boot 3, LangChain4j, RabbitMQ worker loop, Redis SSE stream, SSRF guards & cited PDF reports | — | [💻 Code](https://github.com/bharathreddy55/Research-Agent) |
-| 🎟️ **SeatSync** | High-concurrency ticket booking — Spring Boot microservices, Kafka event streaming, Redis distributed locks, idempotent payments | [🚀 Demo](https://seat-sync-ecru.vercel.app) | [💻 Code](https://github.com/bharathreddy55/SeatSync) |
-| ☁️ **Limitless** | Cross-platform Telegram cloud file manager — date-grouped gallery, nested albums, IndexedDB, Capacitor 8 Android/iOS with Keystore security | [🚀 Web App](https://limitless-tan.vercel.app) | [💻 Code](https://github.com/bharathreddy55/Limitless) |
-| 🎓 **GateLabs** | Multi-exam prep workspace (GATE CS/IT, APPSC Group 2, RRB Station Master, SBI Clerk) — CBT simulator, Gemini AI tutor, mistake analytics | [🎓 Demo](https://gatelabs-taupe.vercel.app) | [💻 Code](https://github.com/bharathreddy55/GateLabs) |
-| 🎙️ **AetherCast** | MERN audio & podcast streaming platform — persistent global player, PWA offline support, Canvas waveform booth, Gemini AI summaries, Supabase ES256 auth | [🎙️ Demo](https://aether-cast-mern.vercel.app/) | [💻 Code](https://github.com/bharathreddy55/AetherCast-MERN) |
-| ❄️ **AuraHabit** | RPG Habit & Goal Tracker — Anime Card Battler + Nordic Ice Fog design, weekly trends, built with Capacitor & Firebase | [🚀 Web App](https://aura-habit-roan.vercel.app) | *Private Repo · Android APK* |
-| 🧠 **QuizMe** | Online examination platform with feedback sentiment analysis and recommendation engine | — | [💻 Code](https://github.com/bharathreddy55/Quiz---Me) |
-| ☁️ **Smart Queue Alert** | Person detection and crowd alert system using AWS S3 and AWS Rekognition | — | [💻 Code](https://github.com/bharathreddy55/Smart-Queue-Alert-System) |
-| 🔒 **Digital Watermarking** | Image ownership verification and watermark embedding with LSB/DCT & OpenCV | — | [💻 Code](https://github.com/bharathreddy55/Digital-Watermarking-Images) |
+#### [ResearchAgent](https://github.com/bharathreddy55/Research-Agent) · Ongoing
+
+ResearchAgent turns a question into a PDF report that readers can check against saved sources. A Spring Boot API queues research jobs in RabbitMQ. Seven agents plan searches, review evidence and check citations.
+
+**Evidence check** · Six of seven quotations matched the source text. Only two claim selections matched the reviewer’s choices. These synthetic cases include deliberate errors to test the review process. They don’t measure live model accuracy.
+
+[**Source code**](https://github.com/bharathreddy55/Research-Agent) · [Try the evidence review](https://bharath-reddy-mu.vercel.app/#researchagent) (select **Preview**) · [Synthetic sample PDF](examples/evidence-example.pdf) · [Agent workflow](examples/workflows.md#researchagent) · [Evaluation](https://github.com/bharathreddy55/Research-Agent/tree/main/evaluation/v1)
+
+#### [SeatSync](https://github.com/bharathreddy55/SeatSync)
+
+SeatSync lets groups reserve adjacent seats together. PostgreSQL row locks protect competing holds, and the booking service checks the hold before confirming a reservation.
+
+**Concurrency test** · Two groups requested overlapping seats. One group secured its seats, and the other group's remaining seat stayed available. [Integration test run](https://github.com/bharathreddy55/SeatSync/actions/runs/51037414150)
+
+[![Two adjacent seats selected in SeatSync’s guest booking screen](https://raw.githubusercontent.com/bharathreddy55/SeatSync/main/docs/demo/seat-selection.png)](https://seat-sync-ecru.vercel.app/demo)
+
+[**Guest demo**](https://seat-sync-ecru.vercel.app/demo) (simulated checkout) · [Source code](https://github.com/bharathreddy55/SeatSync) · [Watch checkout](https://bharath-reddy-mu.vercel.app/Tours/checkout.mp4) · [Booking workflow](examples/workflows.md#seatsync)
+
+#### [GateLabs](https://github.com/bharathreddy55/GateLabs)
+
+GateLabs helps exam candidates see which topics cost them marks. It applies each exam’s scoring rules, saves attempts and links missed questions to worked answers.
+
+**Scoring checks** · [14 automated tests passed](https://github.com/bharathreddy55/Portfolio_Bharath#reproducing-the-project-results) across scoring, attempt history and analytics, including skipped answers and negative marking.
+
+[![GateLabs guest dashboard with sample exam attempts and progress](https://raw.githubusercontent.com/bharathreddy55/GateLabs/main/public/demo/workspace.png)](https://gatelabs-taupe.vercel.app/#/demo)
+
+[**Guest demo**](https://gatelabs-taupe.vercel.app/#/demo) (sample results) · [Source code](https://github.com/bharathreddy55/GateLabs) · [Watch a result review](https://bharath-reddy-mu.vercel.app/Tours/results.webm) · [Scoring workflow](examples/workflows.md#gatelabs)
+
+<details>
+<summary><strong>Six more projects</strong></summary>
+
+- **[Limitless](https://github.com/bharathreddy55/Limitless)** manages Telegram files across web, Android and iOS. Choose **Local library** in the [web app](https://limitless-tan.vercel.app/) to browse sample photos. [Gallery](https://bharath-reddy-mu.vercel.app/Tours/gallery.jpg) · [Albums](https://bharath-reddy-mu.vercel.app/Tours/albums.jpg) · [Platform support](https://github.com/bharathreddy55/Limitless#open-or-install-limitless)
+- **[AetherCast](https://github.com/bharathreddy55/AetherCast-MERN)** pairs podcast playback with transcripts. The music library is private. [Guest podcast demo](https://aether-cast-mern.vercel.app/demo.html) · [Watch playback](https://bharath-reddy-mu.vercel.app/Tours/transcript.webm)
+- **AuraHabit** tracks daily habits and weekly progress. The source is private. [Offline guest mode](https://aura-habit-roan.vercel.app/) · [Before](https://bharath-reddy-mu.vercel.app/Tours/habit-start.jpg) · [After](https://bharath-reddy-mu.vercel.app/Tours/habit-done.jpg)
+- **[QuizMe](https://github.com/bharathreddy55/Quiz---Me)** recommends programming topics to practice based on quiz results.
+- **[Smart Queue Alert](https://github.com/bharathreddy55/Smart-Queue-Alert-System)** counts people in images using Amazon S3 and Rekognition. In one example it detected 9 of 18 people. [Preview sample counts](https://bharath-reddy-mu.vercel.app/#queue) to see how missed detections affect alerts.
+- **[Digital Watermarking](https://github.com/bharathreddy55/Digital-Watermarking-Images)** embeds and extracts hidden image marks using pixel values and frequency coefficients. [Before-and-after examples](https://github.com/bharathreddy55/Digital-Watermarking-Images/blob/main/Digital_Watermarking_Systems.ipynb)
+
+</details>
 
 ---
 
