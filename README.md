@@ -1,8 +1,8 @@
-## Hi, I'm Bharath 👋
+## Hi, I'm Bharath
 
-<p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=38B2AC&width=560&lines=Full+Stack+AI+%26+Java+Engineer;Spring+Boot+%7C+Microservices+%7C+Kafka;LangChain4j+%7C+Gemini+AI+%7C+RabbitMQ;React+%7C+TypeScript+%7C+Capacitor" alt="Typing SVG" />
-</p>
+**Software Engineer | Java • Full Stack • Applied AI**
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;duration=2600&amp;pause=1600&amp;color=238A83&amp;width=460&amp;height=34&amp;lines=Preventing+double+bookings;Checking+citations+in+AI+reports;Finding+patterns+in+exam+mistakes" alt="Project highlights: seat reservations, research citations and exam analytics" />
 
 <p align="left">
   <a href="https://bharath-reddy-mu.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/%F0%9F%8C%90_Portfolio-0052CC?style=for-the-badge&logoColor=white" alt="Portfolio" /></a>
@@ -14,7 +14,10 @@
   <a href="mailto:bharath02032508@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-**B.Tech CSE (Information Security) graduate from VIT Vellore (Class of 2026)** — I build production-grade full-stack Java & AI systems with a focus on distributed backend architecture, autonomous multi-agent pipelines, and application security. From Spring Boot microservices with Kafka, RabbitMQ, and Redis locks to LangChain4j research loops and TypeScript/React + Capacitor apps, I ship resilient software built beyond the happy path.
+I graduated from VIT Vellore in 2026 with a B.Tech in Computer Science and Engineering (Information Security).  
+I built [SeatSync](https://github.com/bharathreddy55/SeatSync) to prevent double bookings and [ResearchAgent](https://github.com/bharathreddy55/Research-Agent) to generate reports with traceable citations.  
+I'm currently learning how to deploy and monitor AI workflows in the cloud.  
+**Open to Software Engineer and Forward Deployment Engineer roles.**
 
 ---
 
