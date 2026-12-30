@@ -12,34 +12,34 @@ Java · Full Stack · Applied AI
   <a href="mailto:allampatibharathkumarreddy@gmail.com"><img src="https://img.shields.io/badge/Email-176B69?style=flat-square" height="20" alt="Email" /></a>
 </p>
 
-I’m a 2026 VIT Vellore graduate in Computer Science and Engineering (Information Security). I’m learning to deploy and monitor AI workflows in the cloud.
+I graduated from VIT Vellore in 2026 with a B.Tech in Computer Science and Engineering (Information Security). I build Java and React applications for research, ticket booking and exam preparation.
 
 **Open to Software Engineer and Forward Deployment Engineer roles.**
 
 ### Featured Projects
 
-**Engineering case studies** · [Recover a stalled report](examples/researchagent.md) · [Prevent double bookings](examples/seatsync.md) · [Verify exam results](examples/gatelabs.md)
+#### ResearchAgent · Ongoing
 
-#### [ResearchAgent](https://github.com/bharathreddy55/Research-Agent) · Ongoing
+Seven agents turn a question into a cited PDF. Spring Boot queues research jobs in RabbitMQ. Readers can track progress and revisit the sources.
 
-Seven agents turn a question into a cited PDF. Spring Boot queues jobs in RabbitMQ. Select **Preview** in the portfolio to check claims against saved sources.
-
-[**Preview cases**](https://bharath-reddy-mu.vercel.app/#researchagent) · [Source code](https://github.com/bharathreddy55/Research-Agent) · [Agent workflow](examples/workflows.md#researchagent)
+[**Portfolio preview**](https://bharath-reddy-mu.vercel.app/#researchagent) · [Source code](https://github.com/bharathreddy55/Research-Agent) · [Case study](examples/researchagent.md)
 
 <details>
 <summary>Evidence review and sample report</summary>
 
+Select **Preview** on the ResearchAgent portfolio card to compare claims with saved excerpts.
+
 **Evidence check** · Six of seven quotations matched the source text. Only two claim selections matched the reviewer’s choices. These synthetic cases include deliberate errors to test the review process. They don’t measure live model accuracy.
 
-[Synthetic sample PDF](examples/evidence-example.pdf) · [Evaluation](https://github.com/bharathreddy55/Research-Agent/tree/main/evaluation/v1)
+[Agent workflow](examples/workflows.md#researchagent) · [Synthetic sample PDF](examples/evidence-example.pdf) · [Evaluation](https://github.com/bharathreddy55/Research-Agent/tree/main/evaluation/v1)
 
 </details>
 
-#### [SeatSync](https://github.com/bharathreddy55/SeatSync)
+#### SeatSync · Group ticket booking
 
 Groups can reserve adjacent seats together. PostgreSQL row locks prevent competing bookings from claiming the same seat. The demo simulates checkout.
 
-[**Guest demo**](https://seat-sync-ecru.vercel.app/demo) · [Source code](https://github.com/bharathreddy55/SeatSync) · [Watch checkout](https://bharath-reddy-mu.vercel.app/Tours/checkout.mp4)
+[**Guest demo**](https://seat-sync-ecru.vercel.app/demo) · [Source code](https://github.com/bharathreddy55/SeatSync) · [Case study](examples/seatsync.md)
 
 <details>
 <summary>Seat map and concurrency test</summary>
@@ -48,15 +48,15 @@ Groups can reserve adjacent seats together. PostgreSQL row locks prevent competi
 
 **Concurrency test** · Two groups requested overlapping seats. One group secured its seats, and the other group's remaining seat stayed available. [Integration test run](https://github.com/bharathreddy55/SeatSync/actions/runs/52699161404)
 
-[Booking workflow](examples/workflows.md#seatsync)
+[Watch checkout](https://bharath-reddy-mu.vercel.app/Tours/checkout.mp4) · [Booking workflow](examples/workflows.md#seatsync)
 
 </details>
 
-#### [GateLabs](https://github.com/bharathreddy55/GateLabs)
+#### GateLabs · Exam preparation
 
 Students can see where they lost marks and review worked answers. The guest demo includes sample attempts scored with exam-specific rules.
 
-[**Guest demo**](https://gatelabs-taupe.vercel.app/#/demo) · [Source code](https://github.com/bharathreddy55/GateLabs) · [Watch a result review](https://bharath-reddy-mu.vercel.app/Tours/results.webm)
+[**Guest demo**](https://gatelabs-taupe.vercel.app/#/demo) · [Source code](https://github.com/bharathreddy55/GateLabs) · [Case study](examples/gatelabs.md)
 
 <details>
 <summary>Exam dashboard and scoring tests</summary>
@@ -65,19 +65,7 @@ Students can see where they lost marks and review worked answers. The guest demo
 
 **Checks** · [102 unit tests passed](https://github.com/bharathreddy55/GateLabs/actions/runs/52700087748), along with browser and Firestore checks. [Reproduce the scoring benchmark](examples/gatelabs.md#measuring-scoring-cost).
 
-[Scoring workflow](examples/workflows.md#gatelabs)
-
-</details>
-
-<details>
-<summary><strong>Six more projects</strong></summary>
-
-- **[Limitless](https://github.com/bharathreddy55/Limitless)** manages Telegram files across web, Android and iOS. Choose **Local library** in the [web app](https://limitless-tan.vercel.app/) to browse sample photos. [Gallery](https://bharath-reddy-mu.vercel.app/Tours/gallery.jpg) · [Albums](https://bharath-reddy-mu.vercel.app/Tours/albums.jpg) · [Platform support](https://github.com/bharathreddy55/Limitless#open-or-install-limitless)
-- **[AetherCast](https://github.com/bharathreddy55/AetherCast-MERN)** pairs podcast playback with transcripts. The music library is private. [Guest podcast demo](https://aether-cast-mern.vercel.app/demo.html) · [Watch playback](https://bharath-reddy-mu.vercel.app/Tours/transcript.webm)
-- **AuraHabit** tracks daily habits and weekly progress. The source is private. [Offline guest mode](https://aura-habit-roan.vercel.app/) · [Before](https://bharath-reddy-mu.vercel.app/Tours/habit-start.jpg) · [After](https://bharath-reddy-mu.vercel.app/Tours/habit-done.jpg)
-- **[QuizMe](https://github.com/bharathreddy55/Quiz---Me)** recommends programming topics to practice based on quiz results.
-- **[Smart Queue Alert](https://github.com/bharathreddy55/Smart-Queue-Alert-System)** counts people in images using Amazon S3 and Rekognition. In one example it detected 9 of 18 people. [Preview sample counts](https://bharath-reddy-mu.vercel.app/#queue) to see how missed detections affect alerts.
-- **[Digital Watermarking](https://github.com/bharathreddy55/Digital-Watermarking-Images)** embeds and extracts hidden image marks using pixel values and frequency coefficients. [Before-and-after examples](https://github.com/bharathreddy55/Digital-Watermarking-Images/blob/main/Digital_Watermarking_Systems.ipynb)
+[Watch a result review](https://bharath-reddy-mu.vercel.app/Tours/results.webm) · [Scoring workflow](examples/workflows.md#gatelabs)
 
 </details>
 
@@ -98,7 +86,7 @@ Students can see where they lost marks and review worked answers. The guest demo
 **AI**  
 ![LangChain4j](https://img.shields.io/badge/LangChain4j-34465A?style=flat) ![Gemini API](https://img.shields.io/badge/Gemini_API-34465A?style=flat)
 
-**Additional tools** · Python (Basic), Node.js (Basic), Express.js (Basic)
+**Additional skills** · Python (Basic), Node.js (Basic), Express.js (Basic)
 
 <details>
 <summary>Core Java and computer science fundamentals</summary>
@@ -108,7 +96,9 @@ Students can see where they lost marks and review worked answers. The guest demo
 
 </details>
 
-### Virtual Training
+### Training and Simulations
+
+#### Virtual training
 
 **Full Stack Web Development** · Pantech Prolabs India Pvt Ltd  
 [Certificate](certificates/Pantech_Full_Stack_Internship.pdf) issued 22 December 2024
@@ -124,24 +114,36 @@ Other exercises covered building REST APIs, connecting PostgreSQL and MongoDB, t
 
 </details>
 
-### Virtual Job Simulations
+#### Virtual job simulation
 
 **Cybersecurity Analyst Job Simulation** · Tata via Forage · August 2025
 
 Assessed an identity and access management (IAM) strategy, designed a custom IAM solution and practiced platform integration. [View certificate](certificates/TATA_Forage_Cybersecurity_Analyst.pdf)
 
-### Certifications
-
-#### Professional credentials
+### Professional Credentials
 
 - **Oracle Cloud Infrastructure 2025 Certified Generative AI Professional**  
   Oracle · Jul 2025 · [PDF](certificates/Oracle_Generative_AI_Professional.pdf)
 - **Google Cybersecurity Professional Certificate**  
   Google via Coursera · Jul 2025 · [PDF](certificates/Google_Cybersecurity_Professional.pdf) · [Verify](https://coursera.org/verify/professional-cert/S9ELSG7CTYKC)
 
-#### Course completions
+#### Course completion
 
 **Claude Code in Action** · Anthropic · May 2026 · [PDF](certificates/Claude%20Code%20in%20Action.pdf) · [Verify](https://verify.skilljar.com/c/zfsd6wb3oo9b)
+
+### More Projects and Courses
+
+<details>
+<summary><strong>Six more projects</strong></summary>
+
+- **[Limitless](https://github.com/bharathreddy55/Limitless)** manages Telegram files across web, Android and iOS. Choose **Local library** in the [web app](https://limitless-tan.vercel.app/) to browse sample photos. [Gallery](https://bharath-reddy-mu.vercel.app/Tours/gallery.jpg) · [Albums](https://bharath-reddy-mu.vercel.app/Tours/albums.jpg) · [Platform support](https://github.com/bharathreddy55/Limitless#open-or-install-limitless)
+- **[AetherCast](https://github.com/bharathreddy55/AetherCast-MERN)** pairs podcast playback with transcripts. The music library is private. [Guest podcast demo](https://aether-cast-mern.vercel.app/demo.html) · [Watch playback](https://bharath-reddy-mu.vercel.app/Tours/transcript.webm)
+- **AuraHabit** tracks daily habits and weekly progress. The source is private. [Offline guest mode](https://aura-habit-roan.vercel.app/) · [Before](https://bharath-reddy-mu.vercel.app/Tours/habit-start.jpg) · [After](https://bharath-reddy-mu.vercel.app/Tours/habit-done.jpg)
+- **[QuizMe](https://github.com/bharathreddy55/Quiz---Me)** recommends programming topics to practice based on quiz results.
+- **[Smart Queue Alert](https://github.com/bharathreddy55/Smart-Queue-Alert-System)** counts people in images using Amazon S3 and Rekognition. In one sample it detected 9 of 18 people. [Preview sample counts](https://bharath-reddy-mu.vercel.app/#queue) to see how missed detections affect alerts.
+- **[Digital Watermarking](https://github.com/bharathreddy55/Digital-Watermarking-Images)** embeds and extracts hidden image marks using pixel values and frequency coefficients. [Before-and-after examples](https://github.com/bharathreddy55/Digital-Watermarking-Images/blob/main/Digital_Watermarking_Systems.ipynb)
+
+</details>
 
 <details>
 <summary><strong>Four more courses</strong></summary>
@@ -153,9 +155,9 @@ Assessed an identity and access management (IAM) strategy, designed a custom IAM
 
 </details>
 
-### Currently exploring
+### Currently Learning
 
-Multi-agent orchestration, cloud security and distributed consensus.
+I’m learning how to deploy AI workflows in the cloud, monitor failed jobs and recover interrupted runs.
 
 ### GitHub Activity
 
