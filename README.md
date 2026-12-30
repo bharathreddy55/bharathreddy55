@@ -104,15 +104,26 @@ Assessed an identity and access management (IAM) strategy, designed a custom IAM
 
 ### Certifications
 
-| | Credential | Issuer / Issued | Verify |
-| :---: | :--- | :--- | :---: |
-| 🏆 | **Oracle OCI 2025 Generative AI Professional** &nbsp;·&nbsp; `101961117OCI25GAIOCP` | Oracle &nbsp;·&nbsp; Jul 2025 | [📄 View](https://github.com/bharathreddy55/bharathreddy55/blob/main/certificates/Oracle_Generative_AI_Professional.pdf) |
-| 🤖 | **Claude Code in Action** &nbsp;·&nbsp; `zfsd6wb3oo9b` | Anthropic &nbsp;·&nbsp; May 2026 | [📄 View](https://github.com/bharathreddy55/bharathreddy55/blob/main/certificates/Claude%20Code%20in%20Action.pdf) · [🌐 Verify](https://verify.skilljar.com/c/zfsd6wb3oo9b) |
-| 🤖 | **Claude Code 101** &nbsp;·&nbsp; `3s4d9e9zojvn` | Anthropic &nbsp;·&nbsp; May 2026 | [📄 View](https://github.com/bharathreddy55/bharathreddy55/blob/main/certificates/Claude%20Code%20101.pdf) · [🌐 Verify](https://verify.skilljar.com/c/3s4d9e9zojvn) |
-| 🤖 | **Claude 101** &nbsp;·&nbsp; `wmfnq2pmzfaa` | Anthropic &nbsp;·&nbsp; May 2026 | [📄 View](https://github.com/bharathreddy55/bharathreddy55/blob/main/certificates/CLAUDE%20101.pdf) · [🌐 Verify](https://verify.skilljar.com/c/wmfnq2pmzfaa) |
-| 🤖 | **Introduction to Claude Cowork** | Anthropic &nbsp;·&nbsp; May 2026 | [📄 View](https://github.com/bharathreddy55/bharathreddy55/blob/main/certificates/Introduction%20to%20CLaude%20cowork.pdf) |
-| 🧠 | **Generative AI Mastermind** | Outskill &nbsp;·&nbsp; Aug 2026 | [📄 View](https://github.com/bharathreddy55/bharathreddy55/blob/main/certificates/Allampati_Bharath_Kumar_Reddy_Certificate.pdf) |
-| 🛡️ | **Google Cybersecurity Professional Certificate** | Coursera &nbsp;·&nbsp; Jul 2025 | [📄 View](https://github.com/bharathreddy55/bharathreddy55/blob/main/certificates/Google_Cybersecurity_Professional.pdf) · [🌐 Verify](https://coursera.org/verify/professional-cert/S9ELSG7CTYKC) |
+#### Professional credentials
+
+| Credential | Issuer | Issued | Links |
+| :--- | :--- | :--- | :--- |
+| **Oracle Cloud Infrastructure 2025 Certified Generative AI Professional** | Oracle | Jul 2025 | [PDF](certificates/Oracle_Generative_AI_Professional.pdf) |
+| **Google Cybersecurity Professional Certificate** | Google via Coursera | Jul 2025 | [PDF](certificates/Google_Cybersecurity_Professional.pdf) · [Verify](https://coursera.org/verify/professional-cert/S9ELSG7CTYKC) |
+
+#### Course completions
+
+**Claude Code in Action** · Anthropic · May 2026 · [PDF](certificates/Claude%20Code%20in%20Action.pdf) · [Verify](https://verify.skilljar.com/c/zfsd6wb3oo9b)
+
+<details>
+<summary>Four more courses</summary>
+
+- **Claude Code 101** · Anthropic · May 2026 · [PDF](certificates/Claude%20Code%20101.pdf) · [Verify](https://verify.skilljar.com/c/3s4d9e9zojvn)
+- **Claude 101** · Anthropic · May 2026 · [PDF](certificates/CLAUDE%20101.pdf) · [Verify](https://verify.skilljar.com/c/wmfnq2pmzfaa)
+- **Introduction to Claude Cowork** · Anthropic · [PDF](certificates/Introduction%20to%20CLaude%20cowork.pdf)
+- **Generative AI Mastermind** · Outskill · [PDF](certificates/Allampati_Bharath_Kumar_Reddy_Certificate.pdf)
+
+</details>
 
 ---
 
