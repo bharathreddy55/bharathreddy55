@@ -1,4 +1,4 @@
-## Hi, I'm Bharath
+# Hi, I'm Bharath
 
 **Software Engineer**  
 Java · Full Stack · Applied AI
@@ -16,11 +16,15 @@ I graduated from VIT Vellore in 2026 with a B.Tech in Computer Science and Engin
 
 **Open to Software Engineer and Forward Deployment Engineer roles.**
 
-### Featured Projects
+## Featured Projects
 
-#### ResearchAgent · Ongoing
+### [ResearchAgent](https://github.com/bharathreddy55/Research-Agent)  `Ongoing`
+
+**Multi-Agent AI Research System**
 
 Seven agents turn a question into a cited PDF. Spring Boot queues research jobs in RabbitMQ. Readers can track progress and revisit the sources.
+
+`Java` `Spring Boot` `RabbitMQ`
 
 [**Portfolio preview**](https://bharath-reddy-mu.vercel.app/#researchagent) · [Source code](https://github.com/bharathreddy55/Research-Agent) · [Case study](examples/researchagent.md)
 
@@ -35,9 +39,15 @@ Select **Preview** on the ResearchAgent portfolio card to compare claims with sa
 
 </details>
 
-#### SeatSync · Group ticket booking
+---
+
+### [SeatSync](https://github.com/bharathreddy55/SeatSync)
+
+**Concurrent Ticket Reservation System**
 
 Groups can reserve adjacent seats together. PostgreSQL row locks prevent competing bookings from claiming the same seat. The demo simulates checkout.
+
+`Java` `Spring Boot` `PostgreSQL`
 
 [**Guest demo**](https://seat-sync-ecru.vercel.app/demo) · [Source code](https://github.com/bharathreddy55/SeatSync) · [Case study](examples/seatsync.md)
 
@@ -52,9 +62,15 @@ Groups can reserve adjacent seats together. PostgreSQL row locks prevent competi
 
 </details>
 
-#### GateLabs · Exam preparation
+---
+
+### [GateLabs](https://github.com/bharathreddy55/GateLabs)
+
+**Exam Preparation and Analytics Platform**
 
 Students can see where they lost marks and review worked answers. The guest demo includes sample attempts scored with exam-specific rules.
+
+`JavaScript` `Firebase` `Chart.js`
 
 [**Guest demo**](https://gatelabs-taupe.vercel.app/#/demo) · [Source code](https://github.com/bharathreddy55/GateLabs) · [Case study](examples/gatelabs.md)
 
@@ -69,7 +85,7 @@ Students can see where they lost marks and review worked answers. The guest demo
 
 </details>
 
-### Technical Skills
+## Technical Skills
 
 **Java & APIs**  
 ![Java](https://img.shields.io/badge/Java-176B69?style=flat) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-176B69?style=flat) ![REST APIs](https://img.shields.io/badge/REST_APIs-34465A?style=flat)
@@ -96,9 +112,9 @@ Students can see where they lost marks and review worked answers. The guest demo
 
 </details>
 
-### Training and Simulations
+## Training and Simulations
 
-#### Virtual training
+### Virtual training
 
 **Full Stack Web Development** · Pantech Prolabs India Pvt Ltd  
 [Certificate](certificates/Pantech_Full_Stack_Internship.pdf) issued 22 December 2024
@@ -114,34 +130,74 @@ Other exercises covered building REST APIs, connecting PostgreSQL and MongoDB, t
 
 </details>
 
-#### Virtual job simulation
+### Virtual job simulation
 
 **Cybersecurity Analyst Job Simulation** · Tata via Forage · August 2025
 
 Assessed an identity and access management (IAM) strategy, designed a custom IAM solution and practiced platform integration. [View certificate](certificates/TATA_Forage_Cybersecurity_Analyst.pdf)
 
-### Professional Credentials
+## Professional Credentials
 
 - **Oracle Cloud Infrastructure 2025 Certified Generative AI Professional**  
   Oracle · Jul 2025 · [PDF](certificates/Oracle_Generative_AI_Professional.pdf)
 - **Google Cybersecurity Professional Certificate**  
   Google via Coursera · Jul 2025 · [PDF](certificates/Google_Cybersecurity_Professional.pdf) · [Verify](https://coursera.org/verify/professional-cert/S9ELSG7CTYKC)
 
-#### Course completion
+### Course completion
 
 **Claude Code in Action** · Anthropic · May 2026 · [PDF](certificates/Claude%20Code%20in%20Action.pdf) · [Verify](https://verify.skilljar.com/c/zfsd6wb3oo9b)
 
-### More Projects and Courses
+## More Projects and Courses
 
 <details>
 <summary><strong>Six more projects</strong></summary>
 
-- **[Limitless](https://github.com/bharathreddy55/Limitless)** manages Telegram files across web, Android and iOS. Choose **Local library** in the [web app](https://limitless-tan.vercel.app/) to browse sample photos. [Gallery](https://bharath-reddy-mu.vercel.app/Tours/gallery.jpg) · [Albums](https://bharath-reddy-mu.vercel.app/Tours/albums.jpg) · [Platform support](https://github.com/bharathreddy55/Limitless#open-or-install-limitless)
-- **[AetherCast](https://github.com/bharathreddy55/AetherCast-MERN)** pairs podcast playback with transcripts. The music library is private. [Guest podcast demo](https://aether-cast-mern.vercel.app/demo.html) · [Watch playback](https://bharath-reddy-mu.vercel.app/Tours/transcript.webm)
-- **AuraHabit** tracks daily habits and weekly progress. The source is private. [Offline guest mode](https://aura-habit-roan.vercel.app/) · [Before](https://bharath-reddy-mu.vercel.app/Tours/habit-start.jpg) · [After](https://bharath-reddy-mu.vercel.app/Tours/habit-done.jpg)
-- **[QuizMe](https://github.com/bharathreddy55/Quiz---Me)** recommends programming topics to practice based on quiz results.
-- **[Smart Queue Alert](https://github.com/bharathreddy55/Smart-Queue-Alert-System)** counts people in images using Amazon S3 and Rekognition. In one sample it detected 9 of 18 people. [Preview sample counts](https://bharath-reddy-mu.vercel.app/#queue) to see how missed detections affect alerts.
-- **[Digital Watermarking](https://github.com/bharathreddy55/Digital-Watermarking-Images)** embeds and extracts hidden image marks using pixel values and frequency coefficients. [Before-and-after examples](https://github.com/bharathreddy55/Digital-Watermarking-Images/blob/main/Digital_Watermarking_Systems.ipynb)
+### [Limitless](https://github.com/bharathreddy55/Limitless)
+
+Organize Telegram files across web, Android and iOS. Choose **Local library** in the [web app](https://limitless-tan.vercel.app/) to browse sample photos. [Gallery](https://bharath-reddy-mu.vercel.app/Tours/gallery.jpg) · [Albums](https://bharath-reddy-mu.vercel.app/Tours/albums.jpg) · [Platform support](https://github.com/bharathreddy55/Limitless#open-or-install-limitless)
+
+`TypeScript` `Telegram`
+
+---
+
+### [AetherCast](https://github.com/bharathreddy55/AetherCast-MERN)
+
+Listen to podcasts while following the transcript. The music library is private. [Guest podcast demo](https://aether-cast-mern.vercel.app/demo.html) · [Watch playback](https://bharath-reddy-mu.vercel.app/Tours/transcript.webm)
+
+`JavaScript` `MERN`
+
+---
+
+### [AuraHabit](https://aura-habit-roan.vercel.app/)
+
+Track daily habits and review weekly progress. The source is private. [Offline guest mode](https://aura-habit-roan.vercel.app/) · [Before](https://bharath-reddy-mu.vercel.app/Tours/habit-start.jpg) · [After](https://bharath-reddy-mu.vercel.app/Tours/habit-done.jpg)
+
+`Offline access` `Habit tracking`
+
+---
+
+### [QuizMe](https://github.com/bharathreddy55/Quiz---Me)
+
+Use your quiz results to choose which programming topics to practice next.
+
+`Java` `Spring MVC`
+
+---
+
+### [Smart Queue Alert](https://github.com/bharathreddy55/Smart-Queue-Alert-System)
+
+The prototype counts people in images. In one sample it detected 9 of 18 people. [Preview sample counts](https://bharath-reddy-mu.vercel.app/#queue) to see how missed detections affect alerts.
+
+`Amazon S3` `Amazon Rekognition`
+
+---
+
+### [Digital Watermarking](https://github.com/bharathreddy55/Digital-Watermarking-Images)
+
+The notebook embeds and extracts hidden image marks using pixel values and frequency coefficients. [Before-and-after examples](https://github.com/bharathreddy55/Digital-Watermarking-Images/blob/main/Digital_Watermarking_Systems.ipynb)
+
+`Python` `Google Colab`
+
 
 </details>
 
@@ -155,11 +211,11 @@ Assessed an identity and access management (IAM) strategy, designed a custom IAM
 
 </details>
 
-### Currently Learning
+## Currently Learning
 
 I’m learning how to deploy AI workflows in the cloud, monitor failed jobs and recover interrupted runs.
 
-### GitHub Activity
+## GitHub Activity
 
 <p align="center">
   <picture>
